@@ -16,7 +16,7 @@ All three tracks contain the identical exercises — same domain behaviour, same
 | Track | Directory | Toolchain | Run the tests |
 | --- | --- | --- | --- |
 | C# | `csharp/` | .NET 10, NUnit | `dotnet test` |
-| Java | `java/` | Java 21 (Temurin), Maven, JUnit 5, AssertJ | `mvn test` |
+| Java | `java/` | Java 21 (Temurin), Maven, JUnit 6, AssertJ | `mvn test` |
 | Python | `python/` | Python 3.13, uv, pytest | `uv sync && uv run pytest` |
 
 Toolchain versions are pinned per track in that directory's `mise.toml`. If you use [mise](https://mise.jdx.dev), run `mise install` inside the track directory you choose; otherwise install the toolchain yourself. Each track has its own `README.md` with details.

@@ -1,6 +1,6 @@
 # Show, Don't Tell — Java exercise workspace
 
-Java track for the "Show, Don't Tell — Using Examples with Coding Agents" exercise (Java 21 / Maven / JUnit 5 / AssertJ).
+Java track for the "Show, Don't Tell — Using Examples with Coding Agents" exercise (Java 21 / Maven / JUnit 6 / AssertJ).
 
 ## Prerequisites
 
